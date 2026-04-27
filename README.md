@@ -47,7 +47,7 @@ A simple full-stack Task Manager application built to demonstrate basic CRUD ope
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repo-link>
+git clone http://github.com/vishu2724/task_manager
 cd task-manager
 ```
 
