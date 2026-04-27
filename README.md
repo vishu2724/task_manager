@@ -10,7 +10,6 @@ A simple full-stack Task Manager application built to demonstrate basic CRUD ope
 * View all tasks
 * Delete tasks
 * Mark tasks as complete / incomplete
-* Clean and minimal user interface
 
 ---
 
